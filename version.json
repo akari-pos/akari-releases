@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/akari-pos/akari-releases/releases/download/v1.1/AkariSushi-POS-1.1.apk",
-  "notes": "الصوصات بقت مجانية، الإضافات المدفوعة، الخصم، رسوم التوصيل، ملاحظات الأوردر، تقسيم الميكس، اللوجو الجديد، وفحص التحديث."
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/akari-pos/akari-releases/releases/download/v1.2/AkariSushi-POS-1.2.apk",
+  "notes": "المنيو الجديد بالكامل + رسوم توصيل بأزرار + و −."
 }
