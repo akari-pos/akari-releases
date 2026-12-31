@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/akari-pos/akari-releases/releases/download/v1.4/AkariSushi-POS-1.4.apk",
-  "notes": "قائمة التحضير: قطع الفرايد من الميكس + أولد فرايد رول بقت رقم واحد فوق القائمة (32 قطعة) وتحته تفصيل كل صنف ساهم بكام قطعة."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/akari-pos/akari-releases/releases/download/v1.5/AkariSushi-POS-1.5.apk",
+  "notes": "الأوردر بيوم ووقت: اختار يوم جاي (والوقت اختياري) والأوردر يدخل في تقفيل يومه، وشريط حجوزات جاية في الكاشير والتقفيل."
 }
