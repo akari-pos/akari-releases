@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/akari-pos/akari-releases/releases/download/v1.3/AkariSushi-POS-1.3.apk",
-  "notes": "قسم سلطات + تعليم الأصناف الناقصة من غير ما تختفي."
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/akari-pos/akari-releases/releases/download/v1.4/AkariSushi-POS-1.4.apk",
+  "notes": "قائمة التحضير: قطع الفرايد من الميكس + أولد فرايد رول بقت رقم واحد فوق القائمة (32 قطعة) وتحته تفصيل كل صنف ساهم بكام قطعة."
 }
